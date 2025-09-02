@@ -45,51 +45,51 @@
 
 :root {
   --radius: 0.625rem;
-  
-  /* Paleta profissional: azul, branco, preto, amarelo */
-  --background: oklch(0.98 0.005 240); /* Branco levemente azulado */
-  --foreground: oklch(0.15 0.02 240); /* Preto azulado */
-  --card: oklch(0.99 0.003 240); /* Branco puro com toque azul */
-  --card-foreground: oklch(0.15 0.02 240);
-  --popover: oklch(0.99 0.003 240);
-  --popover-foreground: oklch(0.15 0.02 240);
-  
-  /* Azul como cor primária */
-  --primary: oklch(0.45 0.15 240); /* Azul profissional */
-  --primary-foreground: oklch(0.98 0.005 240);
-  
-  /* Tons de azul mais claros para secundário */
-  --secondary: oklch(0.92 0.02 240); /* Azul muito claro */
-  --secondary-foreground: oklch(0.25 0.08 240);
-  
-  --muted: oklch(0.94 0.015 240);
-  --muted-foreground: oklch(0.5 0.05 240);
-  
-  /* Amarelo como cor de destaque */
-  --accent: oklch(0.8 0.12 85); /* Amarelo suave */
-  --accent-foreground: oklch(0.2 0.02 240);
-  
-  --destructive: oklch(0.6 0.2 15); /* Vermelho suave */
-  --border: oklch(0.88 0.02 240);
-  --input: oklch(0.95 0.01 240);
-  --ring: oklch(0.45 0.15 240); /* Mesmo azul do primary */
-  
-  /* Charts com tons de azul e amarelo */
-  --chart-1: oklch(0.45 0.15 240); /* Azul principal */
-  --chart-2: oklch(0.6 0.12 240); /* Azul mais claro */
-  --chart-3: oklch(0.35 0.18 240); /* Azul mais escuro */
-  --chart-4: oklch(0.8 0.12 85); /* Amarelo */
-  --chart-5: oklch(0.7 0.08 240); /* Azul acinzentado */
-  
-  /* Sidebar com tons de azul */
-  --sidebar: oklch(0.96 0.01 240);
-  --sidebar-foreground: oklch(0.2 0.05 240);
-  --sidebar-primary: oklch(0.45 0.15 240);
-  --sidebar-primary-foreground: oklch(0.98 0.005 240);
-  --sidebar-accent: oklch(0.9 0.02 240);
-  --sidebar-accent-foreground: oklch(0.25 0.08 240);
-  --sidebar-border: oklch(0.88 0.02 240);
-  --sidebar-ring: oklch(0.45 0.15 240);
+
+  /* Nike Color Palette: Black, White, Orange/Red accents */
+  --background: #ffffff; /* Pure white */
+  --foreground: #000000; /* Pure black */
+  --card: #ffffff; /* White cards */
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+
+  /* Nike Orange as primary */
+  --primary: #ff6900; /* Nike Orange */
+  --primary-foreground: #ffffff;
+
+  /* Light gray for secondary */
+  --secondary: #f5f5f5; /* Light gray */
+  --secondary-foreground: #000000;
+
+  --muted: #fafafa; /* Very light gray */
+  --muted-foreground: #666666; /* Medium gray */
+
+  /* Red accent for highlights */
+  --accent: #dc2626; /* Red */
+  --accent-foreground: #ffffff;
+
+  --destructive: #dc2626; /* Red for destructive */
+  --border: #e5e5e5; /* Light border */
+  --input: #ffffff; /* White inputs */
+  --ring: #ff6900; /* Nike Orange ring */
+
+  /* Charts with Nike colors */
+  --chart-1: #ff6900; /* Nike Orange */
+  --chart-2: #dc2626; /* Red */
+  --chart-3: #000000; /* Black */
+  --chart-4: #666666; /* Gray */
+  --chart-5: #f5f5f5; /* Light gray */
+
+  /* Sidebar with Nike colors */
+  --sidebar: #ffffff;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #ff6900;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f5f5f5;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: #e5e5e5;
+  --sidebar-ring: #ff6900;
 }
 
 .dark {
@@ -100,21 +100,21 @@
   --card-foreground: oklch(0.92 0.01 240);
   --popover: oklch(0.18 0.03 240);
   --popover-foreground: oklch(0.92 0.01 240);
-  
+
   /* Azul mais claro para primary no dark */
   --primary: oklch(0.6 0.12 240); /* Azul mais claro */
   --primary-foreground: oklch(0.12 0.02 240);
-  
+
   --secondary: oklch(0.25 0.05 240); /* Azul escuro secundário */
   --secondary-foreground: oklch(0.88 0.02 240);
-  
+
   --muted: oklch(0.22 0.04 240);
   --muted-foreground: oklch(0.65 0.03 240);
-  
+
   /* Amarelo mais suave no dark */
   --accent: oklch(0.75 0.1 85); /* Amarelo suave */
   --accent-foreground: oklch(0.15 0.02 240);
-  
+
   --destructive: oklch(0.65 0.18 15); /* Vermelho suave */
   --border: oklch(0.3 0.05 240);
   --input: oklch(0.25 0.04 240);
@@ -148,23 +148,23 @@
   .fade-in {
     animation: fadeIn 0.5s ease-in-out;
   }
-  
+
   .slide-up {
     animation: slideUp 0.6s ease-out;
   }
-  
+
   .scale-in {
     animation: scaleIn 0.4s ease-out;
   }
-  
+
   .loading-spinner {
     animation: spin 1s linear infinite;
   }
-  
+
   .pulse-slow {
     animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
   }
-  
+
   .bounce-gentle {
     animation: bounceGentle 2s ease-in-out infinite;
   }
@@ -202,7 +202,8 @@
 }
 
 @keyframes bounceGentle {
-  0%, 100% {
+  0%,
+  100% {
     transform: translateY(0);
   }
   50% {
@@ -303,8 +304,56 @@ html {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  
+
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Nike-inspired enhancements for shadcn UI and responsiveness */
+@layer base {
+  /* Keep a smooth base, introduce glassy header feel if you reuse glass-nav classes in components */
+  .header {
+    @apply w-full sticky top-0 z-40 bg-white border-b border-border;
+  }
+
+  /* Slightly larger base font scale on larger viewports for impact */
+  @media (min-width: 1024px) {
+    html {
+      font-size: 16px;
+    }
+  }
+}
+
+@layer components {
+  /* Quick utility for Nike-style CTAs using shadcn-like styling approach */
+  .nike-cta {
+    @apply rounded-full font-semibold;
+  }
+  .nike-cta.primary {
+    @apply bg-orange-500 text-white;
+  }
+  .nike-cta.secondary {
+    @apply border border-orange-500 text-orange-500 bg-transparent;
+  }
+
+  /* Simple responsive tweaks for hero typography if not overridden by tailwind classes directly */
+  .hero-title {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  }
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: calc(2.5rem + 1vw);
+    }
+  }
+}
+
+/* Ensure a clean responsive behavior for header items (navigation) when screen is small */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .mobile-nav {
+    display: flex;
   }
 }

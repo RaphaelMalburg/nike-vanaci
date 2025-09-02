@@ -49,6 +49,7 @@ This document lists all the placeholder images created for the Nike Store POC ap
 ### Placeholder
 
 - `nike-product-placeholder.png` - Generic placeholder for any missing images
+- `image-you-need.png` - Placeholder image created to represent a needed image during Nike UI migration
 
 ## Landing Page Images
 

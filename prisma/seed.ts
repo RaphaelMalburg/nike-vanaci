@@ -22,6 +22,12 @@ const imageMapping: { [key: string]: string } = {
   "Nike Brasilia Duffel Bag": "/imagensNike/nike-duffel-bag-gray.png",
   "Nike Classic Cap": "/imagensNike/nike-cap-black.png",
   "Nike Elite Socks": "/imagensNike/nike-socks-white.png",
+  "Air Jordan 1 Low": "/imagensNike/jordan-1-low-chicago.png",
+  "Air Jordan 4 Retro": "/imagensNike/jordan-4-white-cement.png",
+  "Jordan Jumpman Logo Tee": "/imagensNike/jordan-tshirt-black.png",
+  "Nike Air Max 270 Feminino": "/imagensNike/nike-air-max-270-pink.png",
+  "Nike Pro Sports Bra": "/imagensNike/nike-sports-bra-black.png",
+  "Nike Yoga Luxe Leggings": "/imagensNike/nike-leggings-black.png",
 };
 
 // Função para obter caminho da imagem
@@ -39,10 +45,8 @@ const products = [
     category: "Tênis",
     price: 129.99,
     stock: 45,
-    size: "42",
-    color: "Branco/Cinza",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Air Max 90"),
   },
   {
@@ -52,10 +56,8 @@ const products = [
     category: "Tênis",
     price: 119.99,
     stock: 60,
-    size: "40",
-    color: "Branco",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Air Force 1"),
   },
   {
@@ -65,10 +67,8 @@ const products = [
     category: "Tênis",
     price: 109.99,
     stock: 35,
-    size: "41",
-    color: "Preto/Branco",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Dunk Low"),
   },
   {
@@ -78,10 +78,8 @@ const products = [
     category: "Tênis",
     price: 99.99,
     stock: 40,
-    size: "39",
-    color: "Branco/Preto",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Blazer Mid"),
   },
 
@@ -93,10 +91,8 @@ const products = [
     category: "Running",
     price: 159.99,
     stock: 30,
-    size: "43",
-    color: "Preto/Vermelho",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike React Infinity Run"),
   },
   {
@@ -106,10 +102,8 @@ const products = [
     category: "Running",
     price: 139.99,
     stock: 50,
-    size: "42",
-    color: "Azul/Branco",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Air Zoom Pegasus"),
   },
   {
@@ -119,10 +113,8 @@ const products = [
     category: "Running",
     price: 79.99,
     stock: 80,
-    size: "41",
-    color: "Cinza/Preto",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Revolution 6"),
   },
   {
@@ -132,10 +124,8 @@ const products = [
     category: "Tênis",
     price: 89.99,
     stock: 55,
-    size: "40",
-    color: "Branco/Azul",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Court Vision Low"),
   },
 
@@ -147,10 +137,8 @@ const products = [
     category: "Roupas",
     price: 69.99,
     stock: 40,
-    size: "M",
-    color: "Preto",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Sportswear Club Fleece"),
   },
   {
@@ -160,10 +148,8 @@ const products = [
     category: "Roupas",
     price: 34.99,
     stock: 100,
-    size: "L",
-    color: "Branco",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Dri-FIT T-Shirt"),
   },
   {
@@ -173,10 +159,8 @@ const products = [
     category: "Roupas",
     price: 89.99,
     stock: 35,
-    size: "M",
-    color: "Cinza",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Tech Fleece Joggers"),
   },
   {
@@ -186,10 +170,8 @@ const products = [
     category: "Roupas",
     price: 39.99,
     stock: 60,
-    size: "L",
-    color: "Preto",
-    gender: "Masculino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Pro Shorts"),
   },
 
@@ -201,10 +183,8 @@ const products = [
     category: "Roupas",
     price: 79.99,
     stock: 25,
-    size: "S",
-    color: "Azul/Branco",
-    gender: "Feminino",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Sportswear Windrunner"),
   },
   {
@@ -214,10 +194,8 @@ const products = [
     category: "Roupas",
     price: 119.99,
     stock: 20,
-    size: "M",
-    color: "Azul Marinho",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Academy Tracksuit"),
   },
 
@@ -229,10 +207,8 @@ const products = [
     category: "Acessórios",
     price: 49.99,
     stock: 30,
-    size: "Único",
-    color: "Preto",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Heritage Backpack"),
   },
   {
@@ -242,10 +218,8 @@ const products = [
     category: "Acessórios",
     price: 39.99,
     stock: 40,
-    size: "M",
-    color: "Cinza/Preto",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Brasilia Duffel Bag"),
   },
   {
@@ -255,10 +229,8 @@ const products = [
     category: "Acessórios",
     price: 24.99,
     stock: 70,
-    size: "Único",
-    color: "Preto",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Classic Cap"),
   },
   {
@@ -268,10 +240,8 @@ const products = [
     category: "Acessórios",
     price: 19.99,
     stock: 90,
-    size: "M",
-    color: "Branco",
-    gender: "Unissex",
-    brand: "Nike",
+    prescription: false,
+    manufacturer: "Nike",
     image: getImagePath("Nike Elite Socks"),
   },
 
@@ -283,11 +253,9 @@ const products = [
     category: "Tênis",
     price: 149.99,
     stock: 25,
-    size: "42",
-    color: "Branco/Vermelho/Preto",
-    gender: "Unissex",
-    brand: "Jordan",
-    image: "/imagensNike/jordan-1-low-chicago.png",
+    prescription: false,
+    manufacturer: "Jordan",
+    image: getImagePath("Air Jordan 1 Low"),
   },
   {
     name: "Air Jordan 4 Retro",
@@ -296,11 +264,9 @@ const products = [
     category: "Tênis",
     price: 199.99,
     stock: 15,
-    size: "43",
-    color: "Branco/Cement",
-    gender: "Unissex",
-    brand: "Jordan",
-    image: "/imagensNike/jordan-4-white-cement.png",
+    prescription: false,
+    manufacturer: "Jordan",
+    image: getImagePath("Air Jordan 4 Retro"),
   },
   {
     name: "Jordan Jumpman Logo Tee",
@@ -309,11 +275,9 @@ const products = [
     category: "Roupas",
     price: 44.99,
     stock: 50,
-    size: "L",
-    color: "Preto",
-    gender: "Masculino",
-    brand: "Jordan",
-    image: "/imagensNike/jordan-tshirt-black.png",
+    prescription: false,
+    manufacturer: "Jordan",
+    image: getImagePath("Jordan Jumpman Logo Tee"),
   },
 
   // PRODUTOS FEMININOS ESPECÍFICOS
@@ -324,11 +288,9 @@ const products = [
     category: "Tênis",
     price: 139.99,
     stock: 35,
-    size: "37",
-    color: "Rosa/Branco",
-    gender: "Feminino",
-    brand: "Nike",
-    image: "/imagensNike/nike-air-max-270-pink.png",
+    prescription: false,
+    manufacturer: "Nike",
+    image: getImagePath("Nike Air Max 270 Feminino"),
   },
   {
     name: "Nike Pro Sports Bra",
@@ -337,11 +299,9 @@ const products = [
     category: "Roupas",
     price: 49.99,
     stock: 45,
-    size: "M",
-    color: "Preto",
-    gender: "Feminino",
-    brand: "Nike",
-    image: "/imagensNike/nike-sports-bra-black.png",
+    prescription: false,
+    manufacturer: "Nike",
+    image: getImagePath("Nike Pro Sports Bra"),
   },
   {
     name: "Nike Yoga Luxe Leggings",
@@ -350,11 +310,9 @@ const products = [
     category: "Roupas",
     price: 79.99,
     stock: 40,
-    size: "S",
-    color: "Preto",
-    gender: "Feminino",
-    brand: "Nike",
-    image: "/imagensNike/nike-leggings-black.png",
+    prescription: false,
+    manufacturer: "Nike",
+    image: getImagePath("Nike Yoga Luxe Leggings"),
   },
 ];
 
@@ -374,30 +332,39 @@ async function main() {
 
   console.log(`✅ ${products.length} produtos Nike inseridos com sucesso!`);
 
-  // Mostrar estatísticas por categoria
-  const categories = await prisma.product.groupBy({
-    by: ["category"],
-    _count: {
-      category: true,
-    },
+  // Mostrar estatísticas simples
+  const totalProducts = await prisma.product.count();
+  console.log(`\n📊 Total de produtos: ${totalProducts}`);
+
+  // Mostrar distribuição por categoria
+  const categories = await prisma.product.findMany({
+    select: { category: true },
+  });
+
+  const categoryCount: { [key: string]: number } = {};
+  categories.forEach((cat) => {
+    categoryCount[cat.category] = (categoryCount[cat.category] || 0) + 1;
   });
 
   console.log("\n📊 Produtos por categoria:");
-  categories.forEach((cat: { category: string; _count: { category: number } }) => {
-    console.log(`   ${cat.category}: ${cat._count.category} produtos`);
+  Object.entries(categoryCount).forEach(([category, count]) => {
+    console.log(`   ${category}: ${count} produtos`);
   });
 
-  // Mostrar estatísticas por marca
-  const brands = await prisma.product.groupBy({
-    by: ["brand"],
-    _count: {
-      brand: true,
-    },
+  // Mostrar distribuição por fabricante
+  const manufacturers = await prisma.product.findMany({
+    select: { manufacturer: true },
   });
 
-  console.log("\n👟 Produtos por marca:");
-  brands.forEach((brand: { brand: string | null; _count: { brand: number } }) => {
-    console.log(`   ${brand.brand || "Sem marca"}: ${brand._count.brand} produtos`);
+  const manufacturerCount: { [key: string]: number } = {};
+  manufacturers.forEach((item) => {
+    const manufacturerName = item.manufacturer || "Sem fabricante";
+    manufacturerCount[manufacturerName] = (manufacturerCount[manufacturerName] || 0) + 1;
+  });
+
+  console.log("\n🏭 Produtos por fabricante:");
+  Object.entries(manufacturerCount).forEach(([manufacturer, count]) => {
+    console.log(`   ${manufacturer}: ${count} produtos`);
   });
 }
 

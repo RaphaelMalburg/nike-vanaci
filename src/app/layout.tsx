@@ -22,8 +22,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Farmácia Vanaci - Seu Parceiro de Confiança em Saúde",
-  description: "Uma farmácia moderna oferecendo produtos e serviços de saúde de qualidade para nossa comunidade.",
+  title: "Nike Store - Just Do It",
+  description: "Discover the latest Nike products. From running shoes to sportswear, find everything you need to elevate your game.",
 };
 
 export default function RootLayout({
@@ -33,23 +33,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50 dark:bg-gray-900 transition-colors duration-300`}
-      >
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-gray-50 dark:bg-gray-900 transition-colors duration-300`}>
         <ThemeProvider>
           <AuthProvider>
             <CartProvider>
               <CartSyncProvider>
                 <CartInitializer>
                   <ChatProvider>
-                  <LayoutContent>
-                    <Navigation />
-                    <main className="min-h-screen">
-                      {children}
-                    </main>
-                  </LayoutContent>
-                  <Chat />
-                  <GlobalCart />
+                    <LayoutContent>
+                      <Navigation />
+                      <main className="min-h-screen">{children}</main>
+                    </LayoutContent>
+                    <Chat />
+                    <GlobalCart />
                   </ChatProvider>
                 </CartInitializer>
               </CartSyncProvider>
