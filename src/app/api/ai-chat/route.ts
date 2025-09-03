@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getPharmacyAgent } from '@/lib/ai-agent';
+import { getNikeStoreAgent } from '@/lib/ai-agent';
 import { generateId } from '@/lib/ai-agent/utils';
 
 // Configuração para permitir streaming
@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
 
     // Obter instância do agente
     console.log('🤖 Criando instância do agente...');
-    const agent = getPharmacyAgent(finalLlmConfig);
+    const agent = getNikeStoreAgent(finalLlmConfig);
     console.log('✅ Agente criado com sucesso');
 
     // Processar com ou sem streaming
@@ -256,7 +256,7 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    const agent = getPharmacyAgent();
+    const agent = getNikeStoreAgent();
 
     switch (action) {
       case 'history':
@@ -302,7 +302,7 @@ export async function DELETE(request: NextRequest) {
       );
     }
 
-    const agent = getPharmacyAgent();
+    const agent = getNikeStoreAgent();
     agent.clearSession(sessionId);
 
     return NextResponse.json({ 
@@ -334,7 +334,7 @@ export async function PUT(request: NextRequest) {
       );
     }
 
-    const agent = getPharmacyAgent();
+    const agent = getNikeStoreAgent();
     agent.updateLLMConfig(llmConfig);
 
     return NextResponse.json({ 

@@ -46,50 +46,50 @@
 :root {
   --radius: 0.625rem;
 
-  /* Nike Color Palette: Black, White, Orange/Red accents */
+  /* Farmácia Vanaci - Modern Minimalist Palette inspired by Nike */
   --background: #ffffff; /* Pure white */
-  --foreground: #000000; /* Pure black */
+  --foreground: #111111; /* Near black for better readability */
   --card: #ffffff; /* White cards */
-  --card-foreground: #000000;
+  --card-foreground: #111111;
   --popover: #ffffff;
-  --popover-foreground: #000000;
+  --popover-foreground: #111111;
 
-  /* Nike Orange as primary */
-  --primary: #ff6900; /* Nike Orange */
+  /* Medical Green as primary - professional and trustworthy */
+  --primary: #059669; /* Emerald green */
   --primary-foreground: #ffffff;
 
-  /* Light gray for secondary */
-  --secondary: #f5f5f5; /* Light gray */
-  --secondary-foreground: #000000;
+  /* Subtle gray for secondary */
+  --secondary: #f8fafc; /* Very light gray */
+  --secondary-foreground: #334155; /* Slate gray */
 
-  --muted: #fafafa; /* Very light gray */
-  --muted-foreground: #666666; /* Medium gray */
+  --muted: #f1f5f9; /* Light slate */
+  --muted-foreground: #64748b; /* Medium slate */
 
-  /* Red accent for highlights */
-  --accent: #dc2626; /* Red */
+  /* Blue accent for medical trust */
+  --accent: #0ea5e9; /* Sky blue */
   --accent-foreground: #ffffff;
 
-  --destructive: #dc2626; /* Red for destructive */
-  --border: #e5e5e5; /* Light border */
+  --destructive: #ef4444; /* Red for destructive */
+  --border: #e2e8f0; /* Light slate border */
   --input: #ffffff; /* White inputs */
-  --ring: #ff6900; /* Nike Orange ring */
+  --ring: #059669; /* Medical green ring */
 
-  /* Charts with Nike colors */
-  --chart-1: #ff6900; /* Nike Orange */
-  --chart-2: #dc2626; /* Red */
-  --chart-3: #000000; /* Black */
-  --chart-4: #666666; /* Gray */
-  --chart-5: #f5f5f5; /* Light gray */
+  /* Charts with medical colors */
+  --chart-1: #059669; /* Medical green */
+  --chart-2: #0ea5e9; /* Sky blue */
+  --chart-3: #334155; /* Slate gray */
+  --chart-4: #64748b; /* Medium slate */
+  --chart-5: #f1f5f9; /* Light slate */
 
-  /* Sidebar with Nike colors */
+  /* Sidebar with medical colors */
   --sidebar: #ffffff;
-  --sidebar-foreground: #000000;
-  --sidebar-primary: #ff6900;
+  --sidebar-foreground: #111111;
+  --sidebar-primary: #059669;
   --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #f5f5f5;
-  --sidebar-accent-foreground: #000000;
-  --sidebar-border: #e5e5e5;
-  --sidebar-ring: #ff6900;
+  --sidebar-accent: #f8fafc;
+  --sidebar-accent-foreground: #334155;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #059669;
 }
 
 .dark {
@@ -326,15 +326,18 @@ html {
 }
 
 @layer components {
-  /* Quick utility for Nike-style CTAs using shadcn-like styling approach */
-  .nike-cta {
-    @apply rounded-full font-semibold;
+  /* Farmácia Vanaci - Modern medical CTAs */
+  .pharmacy-cta {
+    @apply rounded-lg font-semibold transition-all duration-200 ease-in-out;
   }
-  .nike-cta.primary {
-    @apply bg-orange-500 text-white;
+  .pharmacy-cta.primary {
+    @apply bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm hover:shadow-md;
   }
-  .nike-cta.secondary {
-    @apply border border-orange-500 text-orange-500 bg-transparent;
+  .pharmacy-cta.secondary {
+    @apply border border-emerald-600 text-emerald-600 bg-transparent hover:bg-emerald-50;
+  }
+  .pharmacy-cta.outline {
+    @apply border border-slate-300 text-slate-700 bg-white hover:bg-slate-50;
   }
 
   /* Simple responsive tweaks for hero typography if not overridden by tailwind classes directly */

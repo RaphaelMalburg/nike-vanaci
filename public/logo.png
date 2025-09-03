@@ -1,0 +1,19 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="200" height="60" rx="8" fill="#ffffff"/>
+  
+  <!-- Medical Cross -->
+  <g transform="translate(20, 15)">
+    <rect x="10" y="5" width="10" height="20" fill="#ff6900" rx="2"/>
+    <rect x="5" y="10" width="20" height="10" fill="#ff6900" rx="2"/>
+  </g>
+  
+  <!-- Company Name -->
+  <text x="60" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#000000">Farmácia</text>
+  <text x="60" y="45" font-family="Arial, sans-serif" font-size="16" font-weight="normal" fill="#666666">Vanaci</text>
+  
+  <!-- Decorative Element -->
+  <circle cx="170" cy="30" r="15" fill="#ff6900" opacity="0.1"/>
+  <circle cx="170" cy="30" r="8" fill="#ff6900" opacity="0.3"/>
+  <circle cx="170" cy="30" r="3" fill="#ff6900"/>
+</svg>

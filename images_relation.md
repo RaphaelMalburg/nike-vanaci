@@ -51,6 +51,10 @@ This document lists all the placeholder images created for the Nike Store POC ap
 - `nike-product-placeholder.png` - Generic placeholder for any missing images
 - `image-you-need.png` - Placeholder image created to represent a needed image during Nike UI migration
 
+## Brand Assets
+
+- `logo.png` - Farmácia Vanaci logo with medical cross and modern design (SVG format)
+
 ## Landing Page Images
 
 For the landing page, you may need additional images such as:
